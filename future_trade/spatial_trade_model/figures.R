@@ -430,7 +430,7 @@ ggsave("fig_data/decompose.png", p, width = 12, height = 14, dpi = 300)
 ### RESILIENCE: IMPORT DEPENDENCE AND SUPPLIER CONCENTRATION ###
 ###-----------------------------------------------------------###
 
-metric_labs <- c(import_dep = "Import dependence (% of demand)", hhi = "Supplier concentration (HHI)")
+metric_labs <- c(import_dep = "Import dependency (% of demand)", hhi = "Supplier concentration (HHI)")
 
 wrap_lab <- function(x, width = 14)
   vapply(x, function(s) paste(strwrap(s, width), collapse = "\n"), character(1), USE.NAMES = FALSE)
